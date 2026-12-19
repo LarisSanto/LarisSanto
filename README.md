@@ -19,7 +19,6 @@ Atualmente, coloco esse aprendizado em prática desenvolvendo projetos e estrutu
 <br>
 
 <div align="left">
-  <img src="https://img.shields.io/badge/Data_Engineering-00599C?style=for-the-badge&logo=data-engineering&logoColor=white" alt="Data Engineering" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
