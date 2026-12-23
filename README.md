@@ -10,7 +10,7 @@
 </p>
 
 
-Sou graduanda em Sistemas de Informação na Anhembi Morumbi, com foco e direcionamento de estudos para a área de Engenharia e Análise de Dados, com o objetivo de construir soluções eficientes para o processamento e tratamento de informações.
+Sou graduanda em Sistemas de Informação, com foco e direcionamento para a área de Engenharia e Análise de Dados, com o objetivo de construir soluções eficientes para o processamento e tratamento de informações.
 
 Desenvolvo habilidades em: Python, SQL, construção de pipelines de dados end-to-end (ETL), arquitetura de bancos de dados e infraestrutura.
 
